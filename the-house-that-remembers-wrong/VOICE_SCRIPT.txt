@@ -1,0 +1,3 @@
+To use a real voice, record each line from lines.gd and save it in voice/mine/
+using the line's key as the file name, for example voice/mine/i1.wav
+(wav, mp3 or ogg). The game picks it up automatically.
